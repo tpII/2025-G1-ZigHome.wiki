@@ -56,7 +56,17 @@
     --network=host \
     ghcr.io/home-assistant/home-assistant:stable
   ```
-* Se accedió a la interfaz en `http://<IP_RPI>:8123`.
+
+* Para conocer la IP de la Raspberry Pi se ejecutó el comando:
+
+  ```bash
+  hostname -I
+  ```
+
+  El sistema devolvió la dirección IP asignada en la red local.
+
+* Con esa IP se pudo acceder a la interfaz web en `http://<IP_RPI>:8123`.
+
 * Se configuró el usuario inicial, zona horaria y ubicación.
 
 ---
