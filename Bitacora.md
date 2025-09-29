@@ -125,7 +125,7 @@
 
 ---
 
-### Creación de la primera automatización (30/09/2025)
+### Creación de la primera automatización (24/09/2025)
 
 * **Objetivo:** encender la bombilla al detectar movimiento y apagarla tras 30s sin movimiento.
 * Elementos de la automatización:
