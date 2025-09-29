@@ -175,4 +175,3 @@
 * 1 sensor de movimiento emparejado y reportando estados.
 * 1 automatización activa (encendido/apagado automático por movimiento).
 
-📌 **Próximo paso:** expandir la red con más dispositivos y probar Zigbee2MQTT para comparar con ZHA.
