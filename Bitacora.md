@@ -1,7 +1,3 @@
-Perfecto 🙌, con todo lo que me compartiste del historial y tu borrador, te armo la **bitácora completa y pulida en Markdown**, lista para entregar en la materia. Incluye tanto la parte técnica (Raspberry, Docker, Home Assistant, Zigbee) como los errores y aprendizajes.
-
----
-
 # Bitácora del Proyecto ZigHome
 
 **Fecha de inicio:** Septiembre 2025
@@ -170,7 +166,3 @@ Perfecto 🙌, con todo lo que me compartiste del historial y tu borrador, te ar
 * 1 automatización activa (encendido/apagado automático por movimiento).
 
 📌 **Próximo paso:** expandir la red con más dispositivos y probar Zigbee2MQTT para comparar con ZHA.
-
----
-
-¿Querés que te lo prepare también en **versión resumida (media página)** por si el profe no quiere tanta extensión?
