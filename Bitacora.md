@@ -17,7 +17,7 @@
 
 ---
 
-### Instalación del entorno base (24–26/09/2025)
+### Instalación del entorno base (24/09/2025)
 
 * Instalación de Raspberry Pi OS en la Raspberry Pi.
 * Actualización inicial con:
@@ -43,7 +43,7 @@
 
 ---
 
-### Ejecución de Home Assistant en Docker (26/09/2025)
+### Ejecución de Home Assistant en Docker (24/09/2025)
 
 * Se ejecutó correctamente el contenedor con:
 
@@ -71,7 +71,7 @@
 
 ---
 
-### Conexión del dongle Zigbee (27–28/09/2025)
+### Conexión del dongle Zigbee (24/09/2025)
 
 * Se conectó el **Sonoff Zigbee 3.0 USB Dongle Plus**.
 * Identificación del puerto:
@@ -93,7 +93,7 @@
 
 ---
 
-### Configuración de la red Zigbee en ZHA (29/09/2025)
+### Configuración de la red Zigbee en ZHA (24/09/2025)
 
 * Integración añadida desde *Settings → Devices & Services → Add Integration → ZHA*.
 * Selección de *Radio type:* EZSP (Silicon Labs EmberZNet).
@@ -104,7 +104,7 @@
 
 ---
 
-### Emparejamiento de dispositivos Zigbee (29–30/09/2025)
+### Emparejamiento de dispositivos Zigbee (24/09/2025)
 
 **Bombilla Zigbee**
 
@@ -167,7 +167,7 @@
 
 ---
 
-## Estado actual (30/09/2025)
+## Estado actual (24/09/2025)
 
 * Raspberry Pi 3+ corriendo Home Assistant en Docker.
 * Dongle Sonoff Zigbee 3.0 configurado como coordinador.
